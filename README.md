@@ -3,6 +3,7 @@ InnateCoder: Learning Programmatic Options with Foundation Models
 
 This repository contains the code and data for the paper "InnateCoder: Learning Programmatic Options with Foundation Models" by Rubens O. Moraes, Quazi Sadmine, Hendrik Baier, and Levi Lelis, accepted on IJCAI 2025.
 
+This work was partly supported by the [PEER project](https://peer-ai.eu/en/). It explores the learning of interpretable agent behavior.
 
 ## Overview
 InnateCoder is a system that uses foundation models to give reinforcement learning agents "innate skills" before they start interacting with their environment. Unlike traditional reinforcement learning approaches where agents start from scratch, InnateCoder provides programmatic options (reusable skills) that make learning more efficient.
